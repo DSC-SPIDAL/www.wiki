@@ -24,6 +24,7 @@ Related slides:
 
 <iframe class="tscplayer_inline" name="tsc_player" src="http://salsaproj.indiana.edu/DIBBS/Videos/Fox_6_25_2015/Fox_6_25_2015_player.html" scrolling="no" frameborder="0" max-width="100%"></iframe>
 
+[video](http://salsaproj.indiana.edu/DIBBS/Videos/Fox_6_25_2015/Fox_6_25_2015_player.html)
 #### Presenter: John Paden, University of Kansas, 6/26/2015
 
 Powerpoint slides [here](http://spidal.org/Videos/CReSIS-POLAR_spidal_20150626.pptx).
