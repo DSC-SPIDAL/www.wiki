@@ -1,0 +1,23 @@
+Gregor
+======
+* [ ] creates bootstrap www theme and deployment infrastructure
+
+
+Tools
+=====
+
+* use wget http:/.../address.html to get the html page. 
+* edit the page and remove the top and botom content that produce the layout
+* use pandoc address.html -o address.rst to create rst output or possibly better
+
+cleanup rst page in editor 
+
+
+
+Tom, Saliya, Supun
+==================
+
+* [ ] split up tasks so we get content transition completed today or within the hour
+* [ ] create single spidal page from stories
+* [ ] create single mida page from stories
+* [ ] add images to member page which I just created
