@@ -22,6 +22,8 @@ Related slides:
     for Data-intensive Analysis and Science (MIDAS)", 5/15/2015,
     [ppt](http://spidal.org/Videos/MIDAS-RADICAL.pptx)
 
+<iframe class="tscplayer_inline" name="tsc_player" src="http://salsaproj.indiana.edu/DIBBS/Videos/Fox_6_25_2015/Fox_6_25_2015_player.html" scrolling="no" frameborder="0" max-width="100%"></iframe>
+
 #### Presenter: John Paden, University of Kansas, 6/26/2015
 
 Powerpoint slides [here](http://spidal.org/Videos/CReSIS-POLAR_spidal_20150626.pptx).
