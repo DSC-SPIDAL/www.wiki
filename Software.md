@@ -1,4 +1,4 @@
-# Cloudmesh
+# CLOUDMESH CLIENT
 
 * Indiana University
 * Gregor von Laszewski
