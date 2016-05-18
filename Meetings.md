@@ -24,7 +24,6 @@ Related slides:
 
 #### Presenter: John Paden, University of Kansas, 6/26/2015
 
-\
 Powerpoint slides [here](http://spidal.org/Videos/CReSIS-POLAR_spidal_20150626.pptx).
 
 #### Presenter: Jun Kong, Emory University, 7/24/2015
