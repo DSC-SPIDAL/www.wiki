@@ -1,4 +1,4 @@
-# CLoudmesh
+# Cloudmesh
 
 * Cloudmesh Client: an easy to use client to access hypbrid and heterogeneous clouds. 
 
