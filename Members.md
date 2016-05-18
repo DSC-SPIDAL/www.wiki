@@ -1,28 +1,27 @@
-Geoffrey Fox
-=============
+# Geoffrey Fox
 
 Geoffrey Fox received a Ph.D. in Theoretical Physics from Cambridge University and is now professor of Informatics and Computing, and Physics at Indiana University as well as director of the Digital Science Center and Associate Dean for Research and Graduate Studies at the School of Informatics and Computing. He currently works in applying computer science to Bioinformatics, Defense, Earthquake and Ice-sheet Science, Particle Physics and Chemical Informatics and is principal investigator of FutureGrid - a new facility to enable development of new approaches to computing. He is involved in several projects to enhance the capabilities of Minority Serving Institutions.
 
-Shantenu Jha
-=============
+# Shantenu Jha
 
 Prof. Shantenu Jha is an Associate Professor at Rutgers University, a member ofthe Graduate Faculty in the School of Informatics at the University of Edinburgh (UK), and a Visiting Scientist at University College London. Before moving to Rutgers, he was the lead for Cyberinfrastructure Research and Development at the CCT at Louisiana State University. His research interests lie at the triple point of Applied Computing, Cyberinfrastructure R&D and Computational Science. Shantenu is the PI of RADICAL and the lead investigator of RADICAL-Cybertools (including SAGA http://www.saga-project.org), which is a community standard and is part of the official middleware/software stack of most major Production Distributed Cyberinfrastructure - such as US NSF's XSEDE and the European Grid Infrastructure.
 
-Gregor von Laszewski
-====================
+# Gregor von Laszewski
+
+![picture gregor](http://spidal.org/laszewski.jpg)
 
 Gregor von Laszewski is an Assistant Director of CGL and DSC in the Digital Science Center, School of Informatics and Computing, Indiana University, and an Adjunct Associate Professor at Indiana University in the Computer Science department. He is currently conducting research in cloud computing. He held a position at Argonne National Laboratory from Nov. 1996 - Aug. 2009 where he was a scientist and a fellow of the Computation Institute at University of Chicago. During the last two years of that appointment he was on sabbatical and held a position as Associate Professor and the Director of a Lab at Rochester Institute of Technology focusing on Cyberinfrastructure. He received a Masters Degree in 1990 from the University of Bonn, Germany, and a Ph.D. in 1996 from Syracuse University in Computer Science. He has been involved in Grid computing since the term was coined. Current research interests are in the areas of cloud computing.
 
-Judy Qiu
-========
+# Judy Qiu
+
 Dr. Qiu is an assistant professor of Computer Science at Indiana University. She graduated from Syracuse University with an Outstanding Graduate Student Award, completing her Ph.D. in Computer Science in 2005. She leads the SALSA project, encompassing data-intensive computing at the intersection of Cloud and multicore technologies, and offers an online course CloudMOOC as part of the Data Science Program of the School of Informatics and Computing. Her research has been funded by NSF, NIH, Microsoft, Google and Indiana University. She is the recipient of a NSF CAREER Award in 2012 and Indiana University Trustees Award For Teaching Excellence in 2013-2014.
 
-Madhav V. Marathe
-=================
+# Madhav V. Marathe
+
 Marathe is an expert in interaction-based modeling and the simulation of large, complex biological, information, social, and technical systems. As the Director of the Network Dynamics and Simulation Science Laboratory, he leads the basic and applied research program where researchers are advancing the science and engineering of co-evolving complex networks and developing innovative computational tools based on these advances to support policy informatics. Marathe is an ACM Fellow for his contributions to high-performance computing algorithms and software environments for simulating and analyzing socio-technical systems. Marathe is also named a Fellow of IEEE for his contributions to the development of formal models and software tools for understanding socio-technical networks.
 
-David Crandall
-===============
+# David Crandall
+
 David Crandall received a Ph.D. in computer science from Cornell University in 2008 and M.S. and B.S. degrees in computer science and engineering from Pennsylvania State University in 2001. He worked as a postdoctoral associate at Cornell from 2008-2010, and as a research scientist at Eastman Kodak Company from 2001-2003. His main research interest is computer vision, the area of computer science that tries to design algorithms that can “see”. He is particularly interested in visual object recognition and scene understanding. He is also interested in other problems that involve analyzing and modeling large amounts of uncertain data, notably in mining data from the web and from online social networking sites.
 Oliver Beckstein	Oliver Beckstein Oliver Beckstein leads a Computational Biophysics research group in the Center for Biological Physics and the Department of Physics at Arizona State University. His lab uses computational approaches such as molecular dynamics simulations in order to understand the function of biomolecules, in particular membrane proteins, at the molecular level.
 
